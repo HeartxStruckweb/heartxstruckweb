@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HeartxStruck</title>
+<meta name="description" content="HeartxStruck — a graphic novel of music, faith, and unlikely souls colliding in the dark.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== SPLASH ===== -->
+<div id="splash" role="button" tabindex="0" aria-label="Enter HeartxStruck site">
+  <div class="splash-inner">
+    <img src="img/HeartxStruck_Logo_3.gif" alt="HeartxStruck" class="splash-logo">
+    <p class="splash-prompt">click anywhere to enter</p>
+  </div>
+</div>
+
+<!-- ===== SITE ===== -->
+<div id="site">
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="brand">HEART<span class="brand-x">x</span>STRUCK</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#characters" class="nav-link">Characters</a>
+        <a href="#creators" class="nav-link">Creators</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- BANNER -->
+    <section class="banner" aria-label="HeartxStruck banner">
+      <img src="img/Banner1.jpg" alt="HeartxStruck banner artwork featuring two lead characters" class="banner-img">
+      <div class="banner-fade"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section section-about">
+      <div class="container">
+        <h2 class="section-title"><span class="title-line"></span>About HeartxStruck</h2>
+        <div class="about-copy">
+          <p>In the darkest hour, a band of souls hang in the balance between a myriad of pasts and an unknown future. A group of extraordinary musicians emerging into a fast-paced world come together with a clash of backgrounds and talents strumming for a chance to shine, eager to find their place in a world, determined to make their mark.</p>
+          <p>The outcast, the misfit, the runaway, the dropout, the rebel, the troublemaker, the guilty. An unlikely group of individuals face a road ahead that is ready to crush their dreams at every turn, spinning their worlds out of control and into each other as they either hold onto their past as a badge of honor or seek a breakthrough.</p>
+          <p class="about-hook">Is there any love left in this world full of pain, deceit, and the heartfelt burdens of life? Can music break through and help them face the unknown head on? What light out of the darkness awaits them?</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHARACTERS -->
+    <section id="characters" class="section section-characters">
+      <div class="container">
+        <h2 class="section-title"><span class="title-line"></span>Characters</h2>
+        <p class="section-lede">Three bands of broken, brilliant people — pulled into one story. Tap a card to learn what makes them tick.</p>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter characters by group">
+          <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="cryptic-vision" role="tab" aria-selected="false">Cryptic Vision</button>
+          <button class="filter-btn" data-filter="ravens-crown" role="tab" aria-selected="false">Raven&rsquo;s Crown</button>
+          <button class="filter-btn" data-filter="allies" role="tab" aria-selected="false">Friends &amp; Allies</button>
+        </div>
+
+        <div class="char-grid" id="charGrid">
+
+          <!-- Cryptic Vision -->
+          <details class="char-card" data-group="cryptic-vision">
+            <summary>
+              <span class="char-avatar" aria-hidden="true">KS</span>
+              <span class="char-heading">
+                <span class="char-name">Kyan Shiosaki</span>
+                <span class="char-role">Vocalist &middot; Cryptic Vision</span>
+              </span>
+              <span class="char-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="char-body">
+              <dl class="char-stats">
+                <div><dt>Age</dt><dd>23</dd></div>
+                <div><dt>Height</dt><dd>5&rsquo;7&Prime;</dd></div>
+                <div><dt>Birthdate</dt><dd>November 5</dd></div>
+              </dl>
+              <div class="char-lists">
+                <p><strong>Likes:</strong> Reading, writing, drawing, piano, coffee, pasta (especially spaghetti), rainy days and rolling thunder, the gym, getting into fights, cats.</p>
+                <p><strong>Dislikes:</strong> Dishonesty, pushy people, people that are too nice, large crowds, alcohol, frozen food, sour candy.</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="char-card" data-group="cryptic-vision">
+            <summary>
+              <span class="char-avatar" aria-hidden="true">JM</span>
+              <span class="char-heading">
+                <span class="char-name">Julien Meyer <em>&ldquo;Jun&rdquo;</em></span>
+                <span class="char-role">Bassist &middot; Cryptic Vision</span>
+              </span>
+              <span class="char-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="char-body">
+              <dl class="char-stats">
+                <div><dt>Age</dt><dd>24</dd></div>
+                <div><dt>Height</dt><dd>6&rsquo;0&Prime;</dd></div>
+                <div><dt>Birthdate</dt><dd>August 17</dd></div>
+              </dl>
+              <div class="char-lists">
+                <p><strong>Likes:</strong> Being in control, calm behavior, tea (chai), cleanliness, minimalism, piano, cooking, books, geometric shapes, math, fall weather and plants.</p>
+                <p><strong>Dislikes:</strong> Messiness, arguments, making people uneasy, vinegar in anything.</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="char-card" data-group="cryptic-vision">
+            <summary>
+              <span class="char-avatar" aria-hidden="true">KB</span>
+              <span class="char-heading">
+                <span class="char-name">Kaz Beauregard</span>
+                <span class="char-role">Lead Guitarist &middot; Cryptic Vision</span>
+              </span>
+              <span class="char-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="char-body">
+              <dl class="char-stats">
+                <div><dt>Age</dt><dd>25</dd></div>
+                <div><dt>Height</dt><dd>6&rsquo;4&Prime;</dd></div>
+                <div><dt>Birthdate</dt><dd>December 15</dd></div>
+              </dl>
+              <div class="char-lists">
+                <p><strong>Likes:</strong> Cooking, being on time, rom-coms, languages (German, French, some Chinese and English), Tolkien nerd, conventions.</p>
+                <p><strong>Dislikes:</strong> Tardiness, whiny people, being called by his real name Kevin, fried foods, dogs, smoking, and the beach.</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="char-card" data-group="cryptic-vision">
+            <summary>
+              <span class="char-avatar" aria-hidden="true">AS</span>
+              <span class="char-heading">
+                <span class="char-name">Ashley Sullivan <em>&ldquo;Ash&rdquo;</em></span>
+                <span class="char-role">Drummer &middot; Cryptic Vision</span>
+              </span>
+              <span class="char-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="char-body">
+              <dl class="char-stats">
+                <div><dt>Age</dt><dd>24</dd></div>
+                <div><dt>Height</dt><dd>6&rsquo;2&Prime;</dd></div>
+                <div><dt>Birthdate</dt><dd>June 17</dd></div>
+              </dl>
+              <div class="char-lists">
+                <p><strong>Likes:</strong> Eating (especially fried foods), fortune cookies, comic books, manga &amp; anime, k-pop, video games, cracking jokes and the color blue.</p>
+                <p><strong>Dislikes:</strong> Spicy food (gives him hiccups), the gym, and baggy jeans.</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="char-card" data-group="cryptic-vision">
+            <summary>
+              <span class="char-avatar" aria-hidden="true">BM</span>
+              <span class="char-heading">
+                <span class="char-name">Brett McKenzie</span>
+                <span class="char-role">Second Guitarist &middot; Cryptic Vision</span>
+              </span>
+              <span class="char-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="char-body">
+              <dl class="char-stats">
+                <div><dt>Age</dt><dd>23</dd></div>
+                <div><dt>Height</dt><dd>5&rsquo;9&Prime;</dd></div>
+                <div><dt>Birthdate</dt><dd>July 25</dd></div>
+              </dl>
+              <div class="char-lists">
+                <p><strong>Likes:</strong> Racing cars, video games, manga &amp; anime, pop music, Greek mythology.</p>
+                <p><strong>Dislikes:</strong> White chocolate, anything with raisins, getting drunk, bike riding.</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="char-card" data-group="cryptic-vision allies">
+            <summary>
+              <span class="char-avatar" aria-hidden="true">DS</span>
+              <span class="char-heading">
+                <span class="char-name">Devyn Skylar</span>
+                <span class="char-role">Friend of Cryptic Vision</span>
+              </span>
+              <span class="char-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="char-body">
+              <dl class="char-stats">
+                <div><dt>Age</dt><dd>22</dd></div>
+                <div><dt>Height</dt><dd>5&rsquo;4&Prime;</dd></div>
+                <div><dt>Birthdate</dt><dd>March 22</dd></div>
+              </dl>
+              <div class="char-lists">
+                <p><strong>Likes:</strong> Getting people to smile, gothic lolita fashion, Bible study with friends, reading, photography, fall leaves and white chocolate mocha, strawberries and cake.</p>
+                <p><strong>Dislikes:</strong> Being alone, books with sad endings, greasy food.</p>
+              </div>
+            </div>
+          </details>
+
+          <!-- Raven's Crown -->
+          <details class="char-card" data-group="ravens-crown">
+            <summary>
+              <span class="char-avatar" aria-hidden="true">HR</span>
+              <span class="char-heading">
+                <span class="char-name">Helena Catalina Rose</span>
+                <span class="char-role">Vocalist &middot; Raven&rsquo;s Crown</span>
+              </span>
+              <span class="char-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="char-body">
+              <p class="char-subrole">Heiress to Rosado Organic Pharmaceuticals</p>
+              <dl class="char-stats">
+                <div><dt>Age</dt><dd>24</dd></div>
+                <div><dt>Height</dt><dd>5&rsquo;9&Prime;</dd></div>
+                <div><dt>Birthdate</dt><dd>November 2</dd></div>
+              </dl>
+              <div class="char-lists">
+                <p><strong>Likes:</strong> Sleeping in, proving people wrong, spicy food, writing lyrics, movie nights with Cassie, reading biographies, matcha lattes, ravens, roller skating.</p>
+                <p><strong>Dislikes:</strong> Being alone (though she won&rsquo;t admit it), being late, being proven wrong, big dogs (except Bruce, Damien&rsquo;s German Shepherd).</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="char-card" data-group="ravens-crown">
+            <summary>
+              <span class="char-avatar" aria-hidden="true">DE</span>
+              <span class="char-heading">
+                <span class="char-name">David Jeremiah Edison <em>&ldquo;Davy&rdquo;</em></span>
+                <span class="char-role">Guitarist &amp; Composer &middot; Raven&rsquo;s Crown</span>
+              </span>
+              <span class="char-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="char-body">
+              <p class="char-subrole">&ldquo;The Problem&rdquo; &middot; Band promoter</p>
+              <dl class="char-stats">
+                <div><dt>Age</dt><dd>25</dd></div>
+                <div><dt>Height</dt><dd>6&rsquo;2&Prime;</dd></div>
+                <div><dt>Birthdate</dt><dd>September 9</dd></div>
+              </dl>
+              <div class="char-lists">
+                <p><strong>Likes:</strong> Anything and everything Tolkien, his guitar (Galadriel), playing Magic the Gathering, women, networking in the music industry, haircare, deep philosophical conversations, his fans.</p>
+                <p><strong>Dislikes:</strong> Seeing any girl cry, Helena when she&rsquo;s in a bad mood, rap music, split ends, loose fitting clothing.</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="char-card" data-group="ravens-crown">
+            <summary>
+              <span class="char-avatar" aria-hidden="true">DT</span>
+              <span class="char-heading">
+                <span class="char-name">Damien V. Thornson <em>&ldquo;Dames&rdquo;</em></span>
+                <span class="char-role">All-Star Roadie &middot; Raven&rsquo;s Crown</span>
+              </span>
+              <span class="char-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="char-body">
+              <p class="char-subrole">Head of sound engineering at the Unseen Realm</p>
+              <dl class="char-stats">
+                <div><dt>Age</dt><dd>27</dd></div>
+                <div><dt>Height</dt><dd>5&rsquo;11&Prime;</dd></div>
+                <div><dt>Birthdate</dt><dd>March 6</dd></div>
+              </dl>
+              <div class="char-lists">
+                <p><strong>Likes:</strong> Alcohol, metal music, perfect pitch, being the center of attention, leopard print, spicy fried chicken, dogs (especially Bruce), traveling the world, new experiences, teasing Cassie, city life, dark chocolate.</p>
+                <p><strong>Dislikes:</strong> Wise guys, tardiness, non-alcoholic drinks, any kind of tea, any religious talk.</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="char-card" data-group="ravens-crown">
+            <summary>
+              <span class="char-avatar" aria-hidden="true">AP</span>
+              <span class="char-heading">
+                <span class="char-name">Ava Sofia Petrov</span>
+                <span class="char-role">Drummer &middot; Raven&rsquo;s Crown</span>
+              </span>
+              <span class="char-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="char-body">
+              <p class="char-subrole">Davy&rsquo;s childhood friend</p>
+              <dl class="char-stats">
+                <div><dt>Age</dt><dd>25</dd></div>
+                <div><dt>Height</dt><dd>5&rsquo;7&Prime;</dd></div>
+                <div><dt>Birthdate</dt><dd>December 24</dd></div>
+              </dl>
+              <div class="char-lists">
+                <p><strong>Likes:</strong> Banging on the drums, talking about music with Ash, wearing skinny jeans with muscle tees, working out, red lipstick and red hair dye, ramen, art museums, visiting new cities, black coffee.</p>
+                <p><strong>Dislikes:</strong> Slow songs, slow walkers, watching YouTube videos at regular speed, black olives (they make her gag and are &ldquo;the grossest thing in existence&rdquo;).</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="char-card" data-group="ravens-crown">
+            <summary>
+              <span class="char-avatar" aria-hidden="true">RO</span>
+              <span class="char-heading">
+                <span class="char-name">Redmond Ivar Osborne <em>&ldquo;Redd&rdquo;</em></span>
+                <span class="char-role">Bassist &middot; Raven&rsquo;s Crown</span>
+              </span>
+              <span class="char-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="char-body">
+              <p class="char-subrole">&ldquo;Grumpy Beefcake&rdquo;</p>
+              <dl class="char-stats">
+                <div><dt>Age</dt><dd>28</dd></div>
+                <div><dt>Height</dt><dd>6&rsquo;0&Prime;</dd></div>
+                <div><dt>Birthdate</dt><dd>February 5</dd></div>
+              </dl>
+              <div class="char-lists">
+                <p><strong>Likes:</strong> Reading and learning about psychology, his day job helping wannabe delinquents get their crap together and learn music, hardcore metal, steel toed combat boots, watching history documentaries, keeping to himself, lifting weights, big meals.</p>
+                <p><strong>Dislikes:</strong> Being called grumpy, small meals, cardio, Helena&rsquo;s short fuse, fancy events, small talk.</p>
+              </div>
+            </div>
+          </details>
+
+          <!-- Friends & Allies -->
+          <details class="char-card" data-group="allies">
+            <summary>
+              <span class="char-avatar" aria-hidden="true">CE</span>
+              <span class="char-heading">
+                <span class="char-name">Cassandra Jane Everleigh <em>&ldquo;Cassie&rdquo;</em></span>
+                <span class="char-role">Indie Folk Artist</span>
+              </span>
+              <span class="char-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="char-body">
+              <p class="char-subrole">Bartender at the Unseen Realm</p>
+              <dl class="char-stats">
+                <div><dt>Age</dt><dd>23</dd></div>
+                <div><dt>Height</dt><dd>5&rsquo;7&Prime;</dd></div>
+                <div><dt>Birthdate</dt><dd>June 22</dd></div>
+              </dl>
+              <div class="char-lists">
+                <p><strong>Likes:</strong> Reading her Bible, feeding people, playing her ukulele, winter, cowgirl boots, peach cobbler, raccoons, swimming, unsweetened iced tea.</p>
+                <p><strong>Dislikes:</strong> Picky eating, people not listening to her advice, bullying, Damien when he gets drunk.</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="char-card" data-group="allies">
+            <summary>
+              <span class="char-avatar" aria-hidden="true">PA</span>
+              <span class="char-heading">
+                <span class="char-name">Peter Arimura</span>
+                <span class="char-role">Vocalist &middot; The Melancholy Ghouls</span>
+              </span>
+              <span class="char-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="char-body">
+              <p class="char-subrole">Friend of Helena and Cassie</p>
+              <dl class="char-stats">
+                <div><dt>Age</dt><dd>26</dd></div>
+                <div><dt>Height</dt><dd>5&rsquo;11&Prime;</dd></div>
+                <div><dt>Birthdate</dt><dd>March 9</dd></div>
+              </dl>
+              <div class="char-lists">
+                <p><strong>Likes:</strong> Spending time with Cassie, song writing collaborations, cats, melancholy songs, The Cure, poetry, web development, black nail polish, sandals, playing guitar, plum wine, day dreaming, people watching, brewing his own coffee &ldquo;the Peter way.&rdquo;</p>
+                <p><strong>Dislikes:</strong> Secrets, weak excuses, motorcycles, small mindedness, Damien (sometimes), humidity, gossip.</p>
+              </div>
+            </div>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CREATORS -->
+    <section id="creators" class="section section-creators">
+      <div class="container">
+        <h2 class="section-title"><span class="title-line"></span>Meet the Creators</h2>
+        <div class="creators-copy">
+          <p>Nance and Ren started off as online friends, a Puerto Rican and North Carolinian from different parts of the States who knew there was a reason for their fast kinship. Both are creatives with big ideas and stories to tell. What began as a shared interest in J-rock (Japanese rock music/Visual Kei), anime, manga and art continued on well past college. This lifelong friendship has been through many winding roads and life changes, and at the root of this friendship is faith.</p>
+          <p>While in its infancy this comic book started as a passion project in college years, creating unique looking characters, adventurous backstories, and using the influences of the manga-esque style, they had started something unique. However, after entering contests that never panned out, it was an idea that lay dormant for years. With the world changing, times revived the idea with a spark to do more.</p>
+          <p>HeartxStruck became an emergence of two different worlds, two different sets of characters that needed to be slammed together for a far bigger picture than ever before. This passion project took off again with the same heart of the story as it was first created. Faith.</p>
+          <p>Story-telling and art is a way to bring together all sorts of individuals, grafted into a world to bring hope, breathe life and love to those who need it most. With Nance&rsquo;s visual storyboarding and writing abilities, Ren&rsquo;s art and writing background, this became a dream team ready to showcase their creativity.</p>
+          <p class="creators-tagline">HeartxStruck is and always will be a testament of faith and perseverance.</p>
+        </div>
+        <div class="creator-cards">
+          <div class="creator-card">
+            <span class="creator-initial">N</span>
+            <h3>Nance</h3>
+            <p>Visual storyboarding &amp; writing</p>
+          </div>
+          <div class="creator-card">
+            <span class="creator-initial">R</span>
+            <h3>Ren</h3>
+            <p>Art &amp; writing</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#top" class="brand brand-footer">HEART<span class="brand-x">x</span>STRUCK</a>
+      <p>&copy; <span id="year"></span> HeartxStruck. A testament of faith and perseverance.</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
