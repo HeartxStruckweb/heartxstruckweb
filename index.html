@@ -45,6 +45,29 @@
       <div class="banner-fade"></div>
     </section>
 
+    <!-- SIGNUP -->
+    <section class="signup" id="signup" aria-label="Newsletter signup">
+      <div class="container signup-inner">
+        <div class="signup-copy">
+          <h2>Don&rsquo;t miss a beat!</h2>
+          <p>Get HeartxStruck updates sent to your inbox</p>
+        </div>
+
+        <form class="signup-form" id="signupForm" action="https://formspree.io/f/xyeggqdl" method="POST" novalidate>
+          <div class="signup-fields">
+            <label class="visually-hidden" for="signup-name">Name</label>
+            <input class="signup-input" type="text" id="signup-name" name="name" placeholder="Name" autocomplete="name" required>
+
+            <label class="visually-hidden" for="signup-email">Email</label>
+            <input class="signup-input" type="email" id="signup-email" name="email" placeholder="Email" autocomplete="email" required>
+
+            <button class="signup-submit" type="submit">Subscribe</button>
+          </div>
+          <p class="signup-status" id="signupStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
     <!-- ABOUT -->
     <section id="about" class="section section-about">
       <div class="container">

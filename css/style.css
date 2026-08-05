@@ -173,8 +173,101 @@ img { max-width: 100%; display: block; }
 .banner-fade {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom, transparent 70%, var(--cream) 100%);
+  background: linear-gradient(to bottom, transparent 60%, var(--black) 100%);
   pointer-events: none;
+}
+
+/* =========================================================
+   SIGNUP CTA
+   ========================================================= */
+.signup {
+  /* starts black to pick up exactly where .banner-fade leaves off, blooms
+     into red behind the CTA copy, then settles before the hard cut to cream */
+  background: linear-gradient(
+    180deg,
+    var(--black) 0%,
+    var(--red-dark) 22%,
+    var(--red-bright) 55%,
+    var(--red-dark) 100%
+  );
+  padding: 44px 0;
+}
+.signup-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+.signup-copy h2 {
+  font-family: var(--font-display);
+  color: var(--cream);
+  font-size: clamp(1.3rem, 2.4vw, 1.7rem);
+  margin: 0 0 4px;
+}
+.signup-copy p {
+  color: var(--cream-dim);
+  margin: 0;
+  font-size: .98rem;
+}
+
+.signup-form { flex: 0 1 auto; }
+.signup-fields {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.signup-input {
+  font-family: var(--font-body);
+  font-size: .95rem;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1.5px solid rgba(250, 247, 244, .35);
+  background: rgba(11, 10, 10, .25);
+  color: var(--cream);
+  min-width: 200px;
+}
+.signup-input::placeholder { color: rgba(250, 247, 244, .65); }
+.signup-input:focus {
+  outline: none;
+  border-color: var(--cream);
+  background: rgba(11, 10, 10, .4);
+}
+
+.signup-submit {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: .95rem;
+  padding: 12px 26px;
+  border-radius: 8px;
+  border: none;
+  background: var(--ink);
+  color: var(--cream);
+  cursor: pointer;
+  transition: background .2s ease, transform .15s ease;
+}
+.signup-submit:hover { background: var(--black); }
+.signup-submit:active { transform: scale(.97); }
+.signup-submit:disabled { opacity: .6; cursor: not-allowed; }
+
+.signup-status {
+  margin: 10px 0 0;
+  font-size: .85rem;
+  color: var(--cream);
+  min-height: 1.2em;
+}
+.signup-status.is-error { color: #ffd7d7; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 /* =========================================================
@@ -474,4 +567,8 @@ img { max-width: 100%; display: block; }
   .nav-link { width: 100%; }
   .section { padding: 64px 0; }
   .footer-inner { flex-direction: column; text-align: center; }
+
+  .signup-inner { flex-direction: column; align-items: stretch; text-align: center; }
+  .signup-fields { flex-direction: column; }
+  .signup-input, .signup-submit { min-width: 0; width: 100%; }
 }

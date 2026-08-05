@@ -99,4 +99,48 @@
   /* ---------- Footer year ---------- */
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  /* ---------- Newsletter signup (Formspree) ---------- */
+  var signupForm = document.getElementById("signupForm");
+  var signupStatus = document.getElementById("signupStatus");
+
+  if (signupForm && signupStatus) {
+    signupForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      var submitBtn = signupForm.querySelector(".signup-submit");
+      var data = new FormData(signupForm);
+
+      signupStatus.classList.remove("is-error");
+      signupStatus.textContent = "Sending...";
+      submitBtn.disabled = true;
+
+      fetch(signupForm.action, {
+        method: "POST",
+        body: data,
+        headers: { Accept: "application/json" }
+      })
+        .then(function (response) {
+          if (response.ok) {
+            signupStatus.textContent = "Thanks — you're on the list!";
+            signupForm.reset();
+          } else {
+            return response.json().then(function (payload) {
+              var message =
+                payload && payload.errors && payload.errors.length
+                  ? payload.errors.map(function (err) { return err.message; }).join(", ")
+                  : "Something went wrong. Please try again.";
+              throw new Error(message);
+            });
+          }
+        })
+        .catch(function (err) {
+          signupStatus.classList.add("is-error");
+          signupStatus.textContent = err.message || "Something went wrong. Please try again.";
+        })
+        .finally(function () {
+          submitBtn.disabled = false;
+        });
+    });
+  }
 })();
