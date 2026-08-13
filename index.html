@@ -32,6 +32,7 @@
       <nav class="site-nav" id="siteNav">
         <a href="#about" class="nav-link">About</a>
         <a href="#characters" class="nav-link">Characters</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
         <a href="#creators" class="nav-link">Creators</a>
       </nav>
     </div>
@@ -395,6 +396,74 @@
       </div>
     </section>
 
+    <!-- GALLERY -->
+    <section id="gallery" class="section section-gallery">
+      <div class="container">
+        <h2 class="section-title"><span class="title-line"></span>Gallery</h2>
+        <p class="section-lede">Character art and sketches from the HeartxStruck universe. Click any piece to take a closer look.</p>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <button class="gallery-item" data-full="img/gallery/Ateam.jpg" data-caption="A-Team">
+            <img src="img/gallery/Ateam.jpg" alt="A-Team" loading="lazy">
+          </button>
+          <button class="gallery-item" data-full="img/gallery/kyan.jpg" data-caption="Kyan Shiosaki">
+            <img src="img/gallery/kyan.jpg" alt="Kyan Shiosaki" loading="lazy">
+          </button>
+          <button class="gallery-item" data-full="img/gallery/Jun.jpg" data-caption="Julien &ldquo;Jun&rdquo; Meyer">
+            <img src="img/gallery/Jun.jpg" alt="Julien &ldquo;Jun&rdquo; Meyer" loading="lazy">
+          </button>
+          <button class="gallery-item" data-full="img/gallery/Kaz.jpg" data-caption="Kaz Beauregard">
+            <img src="img/gallery/Kaz.jpg" alt="Kaz Beauregard" loading="lazy">
+          </button>
+          <button class="gallery-item" data-full="img/gallery/Ash.jpg" data-caption="Ashley &ldquo;Ash&rdquo; Sullivan">
+            <img src="img/gallery/Ash.jpg" alt="Ashley &ldquo;Ash&rdquo; Sullivan" loading="lazy">
+          </button>
+          <button class="gallery-item" data-full="img/gallery/Brett.jpg" data-caption="Brett McKenzie">
+            <img src="img/gallery/Brett.jpg" alt="Brett McKenzie" loading="lazy">
+          </button>
+          <button class="gallery-item" data-full="img/gallery/devyn.jpg" data-caption="Devyn Skylar">
+            <img src="img/gallery/devyn.jpg" alt="Devyn Skylar" loading="lazy">
+          </button>
+          <button class="gallery-item" data-full="img/gallery/cassandra.jpg" data-caption="Cassandra &ldquo;Cassie&rdquo; Everleigh">
+            <img src="img/gallery/cassandra.jpg" alt="Cassandra &ldquo;Cassie&rdquo; Everleigh" loading="lazy">
+          </button>
+          <button class="gallery-item" data-full="img/gallery/damein.jpg" data-caption="Damien V. Thornson">
+            <img src="img/gallery/damein.jpg" alt="Damien V. Thornson" loading="lazy">
+          </button>
+          <button class="gallery-item" data-full="img/gallery/peterLINEART.jpg" data-caption="Peter Arimura &mdash; lineart">
+            <img src="img/gallery/peterLINEART.jpg" alt="Peter Arimura &mdash; lineart" loading="lazy">
+          </button>
+          <button class="gallery-item" data-full="img/gallery/Kylena.jpg" data-caption="Kyan &amp; Helena">
+            <img src="img/gallery/Kylena.jpg" alt="Kyan &amp; Helena" loading="lazy">
+          </button>
+          <button class="gallery-item" data-full="img/gallery/KyandJun.jpg" data-caption="Kyan &amp; Jun">
+            <img src="img/gallery/KyandJun.jpg" alt="Kyan &amp; Jun" loading="lazy">
+          </button>
+          <button class="gallery-item" data-full="img/gallery/junandkyan.jpg" data-caption="Jun &amp; Kyan">
+            <img src="img/gallery/junandkyan.jpg" alt="Jun &amp; Kyan" loading="lazy">
+          </button>
+          <button class="gallery-item" data-full="img/gallery/Ash&amp;Brett.jpg" data-caption="Ash &amp; Brett">
+            <img src="img/gallery/Ash&amp;Brett.jpg" alt="Ash &amp; Brett" loading="lazy">
+          </button>
+          <button class="gallery-item" data-full="img/gallery/kazprofile.jpg" data-caption="Kaz &mdash; profile">
+            <img src="img/gallery/kazprofile.jpg" alt="Kaz Beauregard &mdash; profile" loading="lazy">
+          </button>
+          <button class="gallery-item" data-full="img/gallery/kaz outfit.jpg" data-caption="Kaz &mdash; outfit design">
+            <img src="img/gallery/kaz outfit.jpg" alt="Kaz Beauregard &mdash; outfit design" loading="lazy">
+          </button>
+          <button class="gallery-item" data-full="img/gallery/junsweater.jpg" data-caption="Jun &mdash; cozy sweater">
+            <img src="img/gallery/junsweater.jpg" alt="Jun &mdash; cozy sweater" loading="lazy">
+          </button>
+          <button class="gallery-item" data-full="img/gallery/Kyan hand.jpg" data-caption="Kyan &mdash; hand study">
+            <img src="img/gallery/Kyan hand.jpg" alt="Kyan &mdash; hand study" loading="lazy">
+          </button>
+          <button class="gallery-item" data-full="img/gallery/Ky hand 2.jpg" data-caption="Kyan &mdash; hand study">
+            <img src="img/gallery/Ky hand 2.jpg" alt="Kyan &mdash; hand study" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
     <!-- CREATORS -->
     <section id="creators" class="section section-creators">
       <div class="container">
@@ -431,6 +500,17 @@
     </div>
   </footer>
 
+</div>
+
+<!-- ===== GALLERY LIGHTBOX ===== -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-btn lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+  <button class="lightbox-btn lightbox-prev" id="lightboxPrev" aria-label="Previous image">&lsaquo;</button>
+  <figure class="lightbox-figure">
+    <img class="lightbox-img" id="lightboxImg" src="" alt="">
+    <figcaption class="lightbox-caption" id="lightboxCaption"></figcaption>
+  </figure>
+  <button class="lightbox-btn lightbox-next" id="lightboxNext" aria-label="Next image">&rsaquo;</button>
 </div>
 
 <script src="js/script.js"></script>

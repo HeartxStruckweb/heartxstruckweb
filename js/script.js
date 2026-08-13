@@ -143,4 +143,57 @@
         });
     });
   }
+
+  /* ---------- Gallery lightbox ---------- */
+  var galleryItems = Array.prototype.slice.call(document.querySelectorAll(".gallery-item"));
+  var lightbox = document.getElementById("lightbox");
+  var lightboxImg = document.getElementById("lightboxImg");
+  var lightboxCaption = document.getElementById("lightboxCaption");
+  var lightboxClose = document.getElementById("lightboxClose");
+  var lightboxPrev = document.getElementById("lightboxPrev");
+  var lightboxNext = document.getElementById("lightboxNext");
+  var currentIndex = -1;
+
+  function showImage(index) {
+    if (!galleryItems.length) return;
+    currentIndex = (index + galleryItems.length) % galleryItems.length;
+    var item = galleryItems[currentIndex];
+    lightboxImg.src = item.getAttribute("data-full");
+    lightboxImg.alt = item.getAttribute("data-caption") || "";
+    lightboxCaption.textContent = item.getAttribute("data-caption") || "";
+  }
+
+  function openLightbox(index) {
+    showImage(index);
+    lightbox.classList.add("is-open");
+    lightbox.setAttribute("aria-hidden", "false");
+    body.classList.add("lightbox-open");
+  }
+
+  function closeLightbox() {
+    lightbox.classList.remove("is-open");
+    lightbox.setAttribute("aria-hidden", "true");
+    body.classList.remove("lightbox-open");
+  }
+
+  if (lightbox && galleryItems.length) {
+    galleryItems.forEach(function (item, index) {
+      item.addEventListener("click", function () { openLightbox(index); });
+    });
+
+    lightboxClose.addEventListener("click", closeLightbox);
+    lightboxPrev.addEventListener("click", function () { showImage(currentIndex - 1); });
+    lightboxNext.addEventListener("click", function () { showImage(currentIndex + 1); });
+
+    lightbox.addEventListener("click", function (e) {
+      if (e.target === lightbox) closeLightbox();
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (!lightbox.classList.contains("is-open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") showImage(currentIndex - 1);
+      if (e.key === "ArrowRight") showImage(currentIndex + 1);
+    });
+  }
 })();
