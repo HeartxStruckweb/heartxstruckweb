@@ -200,6 +200,15 @@ img { max-width: 100%; display: block; }
   gap: 28px;
   flex-wrap: wrap;
 }
+.signup-eyebrow {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: .76rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--yellow);
+  margin: 0 0 8px;
+}
 .signup-copy h2 {
   font-family: var(--font-display);
   color: var(--cream);
